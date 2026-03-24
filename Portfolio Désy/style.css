@@ -1,0 +1,502 @@
+/* Charte graphique — déclinaisons de bleu */
+:root {
+    --bleu-nuit: #0c1d33;
+    --bleu-fonce: #1e3a8a;
+    --bleu: #2563eb;
+    --bleu-vif: #3b82f6;
+    --bleu-clair: #60a5fa;
+    --bleu-pale: #dbeafe;
+    --bleu-bg: #eff6ff;
+    --blanc: #ffffff;
+    --texte: #1e293b;
+    --texte-muted: #64748b;
+    --bordure: #bfdbfe;
+    --radius: 12px;
+    --radius-sm: 8px;
+    --ombre: 0 8px 32px rgba(30, 58, 138, 0.12);
+    --ombre-legere: 0 2px 12px rgba(37, 99, 235, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--texte);
+    background: var(--bleu-bg);
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-fonce) 100%);
+    color: var(--blanc);
+    padding: 1rem 1.5rem;
+    box-shadow: var(--ombre-legere);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--blanc);
+    flex-shrink: 0;
+}
+
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.25rem;
+}
+
+header nav a {
+    color: rgba(255, 255, 255, 0.82);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.15s ease;
+}
+
+header nav a:hover {
+    color: var(--blanc);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: var(--bleu-clair);
+}
+
+#hero.intro {
+    padding: 2.75rem 1.5rem;
+    background: linear-gradient(180deg, var(--blanc) 0%, var(--bleu-bg) 55%);
+    border-bottom: 1px solid var(--bordure);
+}
+
+.intro-inner {
+    max-width: 56rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(11rem, 17rem) 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.intro-photo img {
+    width: 100%;
+    max-width: 15rem;
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 3px solid var(--bleu-pale);
+    box-shadow: var(--ombre-legere);
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.intro-texte {
+    text-align: left;
+    min-width: 0;
+}
+
+.intro-texte h1 {
+    margin: 0 0 0.35rem;
+    font-size: clamp(1.65rem, 4vw, 2rem);
+    font-weight: 700;
+    color: var(--bleu-fonce);
+    letter-spacing: -0.02em;
+}
+
+.intro-texte h2 {
+    margin: 0 0 0.85rem;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--bleu);
+}
+
+.intro-accroche {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    color: var(--texte);
+}
+
+.intro-bio {
+    margin: 0 0 1.1rem;
+    font-size: 0.98rem;
+    color: var(--texte-muted);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 0.25rem;
+    padding: 0.65rem 1.35rem;
+    background: var(--bleu);
+    color: var(--blanc);
+    text-decoration: none;
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: var(--ombre-legere);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+    background: var(--bleu-fonce);
+    color: var(--blanc);
+}
+
+.skills {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    max-width: 22rem;
+}
+
+.skill span {
+    font-weight: 600;
+    color: var(--bleu-fonce);
+    font-size: 0.9rem;
+}
+
+.bar {
+    height: 8px;
+    background: var(--bleu-pale);
+    border-radius: 999px;
+    margin-top: 0.4rem;
+    overflow: hidden;
+    border: 1px solid var(--bordure);
+}
+
+.progress.html {
+    width: 75%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--bleu) 0%, var(--bleu-vif) 100%);
+    border-radius: 999px;
+}
+
+.progress.css {
+    width: 65%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--bleu-fonce) 0%, var(--bleu) 100%);
+    border-radius: 999px;
+}
+
+#projects > h2,
+#parcours > h2,
+#contact > h2 {
+    max-width: 42rem;
+    margin: 0 auto 1.35rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--bleu-fonce);
+    letter-spacing: -0.02em;
+    text-align: center;
+}
+
+@media (max-width: 640px) {
+    .intro-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .intro-texte {
+        text-align: center;
+    }
+
+    .intro-photo img {
+        max-width: 12rem;
+    }
+
+    .skills {
+        margin-left: auto;
+        margin-right: auto;
+        max-width: 100%;
+    }
+}
+
+#projects {
+    background: var(--blanc);
+    border-top: 1px solid var(--bordure);
+    border-bottom: 1px solid var(--bordure);
+    padding: 2.75rem 1.5rem;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.35rem;
+    justify-content: center;
+    max-width: 56rem;
+    margin: 0 auto;
+}
+
+.card {
+    flex: 1 1 14rem;
+    max-width: 17rem;
+    background: var(--bleu-bg);
+    border: 1px solid var(--bordure);
+    border-radius: var(--radius);
+    padding: 1rem;
+    box-shadow: var(--ombre-legere);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    border-color: var(--bleu-clair);
+    box-shadow: var(--ombre);
+}
+
+.card img {
+    width: 100%;
+    height: 8.5rem;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--bordure);
+}
+
+.card h3 {
+    margin: 0.7rem 0 0.3rem;
+    font-size: 1rem;
+    color: var(--bleu-fonce);
+}
+
+.card p {
+    margin: 0 0 0.7rem;
+    font-size: 0.875rem;
+    color: var(--texte-muted);
+}
+
+.tag {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--bleu-fonce);
+    background: var(--bleu-pale);
+    padding: 0.25rem 0.55rem;
+    border-radius: 6px;
+    border: 1px solid var(--bordure);
+}
+
+#parcours {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 3.25rem;
+}
+
+.timeline {
+    position: relative;
+    max-width: 36rem;
+    margin: 0.5rem auto 0;
+    --timeline-track: 1.75rem;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: calc(var(--timeline-track) / 2);
+    top: 0.65rem;
+    bottom: 0.65rem;
+    width: 2px;
+    transform: translateX(-50%);
+    background: linear-gradient(180deg, var(--bleu) 0%, var(--bleu-pale) 100%);
+    border-radius: 2px;
+}
+
+.event {
+    position: relative;
+    display: grid;
+    grid-template-columns: var(--timeline-track) 1fr;
+    gap: 0 1.15rem;
+    align-items: start;
+    margin: 0 0 1.25rem;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.event:last-child {
+    margin-bottom: 0;
+}
+
+.event-dot {
+    position: relative;
+    z-index: 1;
+    justify-self: center;
+    width: 0.875rem;
+    height: 0.875rem;
+    margin-top: 0.55rem;
+    background: var(--blanc);
+    border: 3px solid var(--bleu);
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px var(--bleu-bg);
+}
+
+.event-content {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.2rem;
+    box-shadow: var(--ombre-legere);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-content:hover {
+    border-color: rgba(37, 99, 235, 0.35);
+    box-shadow: var(--ombre);
+}
+
+.event h3 {
+    margin: 0 0 0.45rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--bleu);
+}
+
+.event p {
+    margin: 0;
+    font-size: 0.94rem;
+    line-height: 1.55;
+    color: var(--texte-muted);
+}
+
+@media (max-width: 480px) {
+    .timeline {
+        --timeline-track: 1.5rem;
+    }
+
+    .event {
+        gap: 0 0.85rem;
+    }
+
+    .event-dot {
+        width: 0.75rem;
+        height: 0.75rem;
+        border-width: 2px;
+        box-shadow: 0 0 0 3px var(--bleu-bg);
+    }
+
+    .event-content {
+        padding: 0.85rem 1rem;
+    }
+}
+
+#contact {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 2.75rem 1.5rem;
+    text-align: center;
+}
+
+.contact-intro {
+    margin: 0 auto 1.75rem;
+    max-width: 28rem;
+    color: var(--texte-muted);
+    font-size: 0.98rem;
+    line-height: 1.55;
+}
+
+.contact-intro a {
+    color: var(--bleu);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.contact-intro a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.contact-form {
+    max-width: 26rem;
+    margin: 0 auto;
+    text-align: left;
+    position: relative;
+}
+
+.form-honey {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.form-group {
+    margin-bottom: 1.1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--bleu-fonce);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    font: inherit;
+    font-size: 0.95rem;
+    color: var(--texte);
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: var(--radius-sm);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #94a3b8;
+}
+
+.contact-form input:hover,
+.contact-form textarea:hover {
+    border-color: var(--bleu-clair);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--bleu);
+    box-shadow: 0 0 0 3px var(--bleu-pale);
+}
+
+.contact-form textarea {
+    min-height: 7.5rem;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.btn-submit {
+    width: 100%;
+    margin-top: 0.35rem;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+
+.bas-page {
+    text-align: center;
+    padding: 1.35rem 1rem;
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.75);
+    background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-fonce) 100%);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.bas-page p {
+    margin: 0;
+}

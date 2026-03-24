@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio de Désy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Désy</h1>
+        <nav>
+            <a href="#hero">Accueil</a>
+            <a href="#about">À propos</a>
+            <a href="#projects">Projets</a>
+            <a href="#parcours">Parours</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="hero" class="intro">
+        <div class="intro-inner">
+            <div class="intro-photo">
+                <img src="images/Désy.jpeg" alt="photo de Désy">
+            </div>
+            <div class="intro-texte">
+                <h1>Désy Kiounda</h1>
+                <h2>Etudiante en Licence 1 Informatique</h2>
+                <p class="intro-accroche">Je crée des sites web modernes et simples.</p>
+                <p class="intro-bio">Je suis une étudiante passionnée par le développement web.</p>
+                <a href="#projects" class="btn">Voir mes projets</a>
+                <div class="skills">
+                    <div class="skill">
+                        <span>HTML</span>
+                        <div class="bar">
+                            <div class="progress html"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>CSS</span>
+                        <div class="bar">
+                            <div class="progress css"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="projects">
+        <h2>Mes Projets</h2>
+        <div class="cards">
+            <article class="card">
+                <img src="images/Stade Abdoulaye Wade.png" alt="aperçu du projet 1">
+                <h3>Projet 1: Stade Abdoulaye Wade</h3>
+                <p> Le Stade Abdoulaye Wade est un stade multifonctionnel situé à Dakar, au Sénégal.</p>
+                <span class="tag">HTML CSS</span>
+            </article>
+            <article class="card">
+                <img src="images/Site-Restaurant.png" alt="aperçu du projet 2">
+                <h3>Projet 2: Site Web de Restaurant</h3>
+                <p> Un site web moderne pour un restaurant local.</p>
+                <span class="tag">HTML CSS</span>
+            </article>
+            <article class="card">
+                <img src="images/Site Boutique en ligne.png" alt="aperçu du projet 3">
+                <h3>Projet 3: Site Boutique en ligne</h3>
+                <p> Un site web moderne pour une boutique en ligne.</p>
+                <span class="tag">HTML CSS</span>
+            </article>
+            <article class="card">
+                <img src="images/Logos universités.png" alt="aperçu du projet 4">
+                <h3>Projet 4: Logos Universités</h3>
+                <p> Design de logos pour plusieurs universités congolaises.</p>
+                <span class="tag">HTML CSS</span>
+            </article>
+        </div>
+    </section>
+
+    <section id="parcours">
+        <h2>Mon Parcours</h2>
+        <div class="timeline">
+           <article class="event">
+                <span class="event-dot" aria-hidden="true"></span>
+                <div class="event-content">
+                    <h3>2025-2026</h3>
+                    <p>Licence 1 Informatique en cours à l'Ecole supérieure de technologie et de management</p>
+                </div>
+            </article>
+            <article class="event">
+                <span class="event-dot" aria-hidden="true"></span>
+                <div class="event-content">
+                    <h3>2024-2025</h3>
+                    <p>Obtention du baccalauréat en série scientifique avec mention bien</p>
+                </div>
+            </article>
+            article class="event">
+            <span class="event-dot" aria-hidden="true"></span>
+            <div class="event-content">
+                <h3>2020-2021</h3>
+                <p>Obtention du Brevet d'études du premier cycle.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p class="contact-intro">N'hésitez pas à me contacter via ce formulaire ou directement à <a href="mailto:desykiounda878@gmail.com">desykiounda878@gmail.com</a>
+        </p>
+        <form class="contact-form" action="https://formsubmit.co/desykiounda878@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Message depuis le potfolio de Désy">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form-group">
+                <label for="contact-nom">Nom</label>
+                <input id="contact-nom" name="nom" type="text" required autocomplete="name" placeholder="votre nom">
+            </div>
+            <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input id="contact-email" name="email" type="email" required autocomplete="email" placeholder="votre email">
+            </div>
+            <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" requiredplaceholder="votre message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-submit">Envoyer</button>
+        </form>
+    </section>
+    <footer class="bas-page">
+        <p>Site fait avec ❤️ par Désy</p>
+    </footer>
+</body>
+
+</html>
